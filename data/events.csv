@@ -1,0 +1,31 @@
+event_id,event_name,category,event_date,day_of_week,venue_capacity,ticket_type
+EVT_001,Tech & Community Session #1,Speaker Session,2026-01-10,Saturday,60,Free
+EVT_002,Tech & Community Session #2,Networking,2026-01-15,Thursday,60,Free
+EVT_003,Tech & Community Session #3,Workshop,2026-01-20,Tuesday,200,Free
+EVT_004,Tech & Community Session #4,Speaker Session,2026-01-25,Sunday,100,Paid
+EVT_005,Tech & Community Session #5,Speaker Session,2026-01-30,Friday,100,Paid
+EVT_006,Tech & Community Session #6,Networking,2026-02-04,Wednesday,60,Paid
+EVT_007,Tech & Community Session #7,Workshop,2026-02-09,Monday,200,Free
+EVT_008,Tech & Community Session #8,Workshop,2026-02-14,Saturday,60,Free
+EVT_009,Tech & Community Session #9,Speaker Session,2026-02-19,Thursday,60,Free
+EVT_010,Tech & Community Session #10,Hackathon,2026-02-24,Tuesday,150,Free
+EVT_011,Tech & Community Session #11,Speaker Session,2026-03-01,Sunday,150,Free
+EVT_012,Tech & Community Session #12,Speaker Session,2026-03-06,Friday,150,Free
+EVT_013,Tech & Community Session #13,Speaker Session,2026-03-11,Wednesday,100,Free
+EVT_014,Tech & Community Session #14,Speaker Session,2026-03-16,Monday,200,Paid
+EVT_015,Tech & Community Session #15,Networking,2026-03-21,Saturday,200,Free
+EVT_016,Tech & Community Session #16,Workshop,2026-03-26,Thursday,200,Free
+EVT_017,Tech & Community Session #17,Networking,2026-03-31,Tuesday,200,Free
+EVT_018,Tech & Community Session #18,Networking,2026-04-05,Sunday,150,Free
+EVT_019,Tech & Community Session #19,Networking,2026-04-10,Friday,100,Free
+EVT_020,Tech & Community Session #20,Speaker Session,2026-04-15,Wednesday,100,Free
+EVT_021,Tech & Community Session #21,Hackathon,2026-04-20,Monday,150,Paid
+EVT_022,Tech & Community Session #22,Workshop,2026-04-25,Saturday,100,Paid
+EVT_023,Tech & Community Session #23,Hackathon,2026-04-30,Thursday,150,Paid
+EVT_024,Tech & Community Session #24,Networking,2026-05-05,Tuesday,200,Paid
+EVT_025,Tech & Community Session #25,Networking,2026-05-10,Sunday,150,Free
+EVT_026,Tech & Community Session #26,Hackathon,2026-05-15,Friday,200,Paid
+EVT_027,Tech & Community Session #27,Hackathon,2026-05-20,Wednesday,200,Free
+EVT_028,Tech & Community Session #28,Hackathon,2026-05-25,Monday,60,Free
+EVT_029,Tech & Community Session #29,Networking,2026-05-30,Saturday,150,Free
+EVT_030,Tech & Community Session #30,Networking,2026-06-04,Thursday,60,Free

@@ -1,0 +1,1801 @@
+attendee_id,user_type,acquisition_channel
+USR_0001,First-Year,Instagram
+USR_0002,First-Year,LinkedIn
+USR_0003,Working Pro,WhatsApp
+USR_0004,First-Year,LinkedIn
+USR_0005,First-Year,Campus Poster
+USR_0006,Senior,Campus Poster
+USR_0007,First-Year,WhatsApp
+USR_0008,Working Pro,WhatsApp
+USR_0009,First-Year,WhatsApp
+USR_0010,Working Pro,Instagram
+USR_0011,Senior,Instagram
+USR_0012,First-Year,WhatsApp
+USR_0013,First-Year,LinkedIn
+USR_0014,Working Pro,Instagram
+USR_0015,Senior,Instagram
+USR_0016,Senior,LinkedIn
+USR_0017,Senior,LinkedIn
+USR_0018,First-Year,LinkedIn
+USR_0019,First-Year,WhatsApp
+USR_0020,First-Year,LinkedIn
+USR_0021,Working Pro,LinkedIn
+USR_0022,Senior,Instagram
+USR_0023,First-Year,LinkedIn
+USR_0024,First-Year,Instagram
+USR_0025,First-Year,WhatsApp
+USR_0026,First-Year,LinkedIn
+USR_0027,Senior,WhatsApp
+USR_0028,Senior,WhatsApp
+USR_0029,Working Pro,Instagram
+USR_0030,Senior,Campus Poster
+USR_0031,First-Year,WhatsApp
+USR_0032,Senior,LinkedIn
+USR_0033,Senior,Instagram
+USR_0034,Senior,WhatsApp
+USR_0035,Senior,LinkedIn
+USR_0036,Senior,Instagram
+USR_0037,Senior,LinkedIn
+USR_0038,First-Year,WhatsApp
+USR_0039,First-Year,WhatsApp
+USR_0040,First-Year,Instagram
+USR_0041,First-Year,LinkedIn
+USR_0042,Senior,WhatsApp
+USR_0043,First-Year,Instagram
+USR_0044,Senior,WhatsApp
+USR_0045,Working Pro,Instagram
+USR_0046,First-Year,WhatsApp
+USR_0047,First-Year,Campus Poster
+USR_0048,Senior,WhatsApp
+USR_0049,First-Year,WhatsApp
+USR_0050,First-Year,WhatsApp
+USR_0051,First-Year,WhatsApp
+USR_0052,First-Year,Instagram
+USR_0053,Working Pro,Campus Poster
+USR_0054,Working Pro,WhatsApp
+USR_0055,Senior,LinkedIn
+USR_0056,Working Pro,Instagram
+USR_0057,Working Pro,Instagram
+USR_0058,First-Year,LinkedIn
+USR_0059,Working Pro,WhatsApp
+USR_0060,Senior,LinkedIn
+USR_0061,Working Pro,LinkedIn
+USR_0062,Working Pro,WhatsApp
+USR_0063,First-Year,LinkedIn
+USR_0064,First-Year,WhatsApp
+USR_0065,First-Year,Instagram
+USR_0066,First-Year,WhatsApp
+USR_0067,Working Pro,LinkedIn
+USR_0068,Working Pro,LinkedIn
+USR_0069,First-Year,LinkedIn
+USR_0070,Senior,WhatsApp
+USR_0071,First-Year,LinkedIn
+USR_0072,First-Year,LinkedIn
+USR_0073,First-Year,LinkedIn
+USR_0074,First-Year,LinkedIn
+USR_0075,Working Pro,LinkedIn
+USR_0076,First-Year,Instagram
+USR_0077,Senior,WhatsApp
+USR_0078,Senior,Instagram
+USR_0079,First-Year,LinkedIn
+USR_0080,Working Pro,WhatsApp
+USR_0081,Working Pro,WhatsApp
+USR_0082,First-Year,WhatsApp
+USR_0083,Senior,Instagram
+USR_0084,First-Year,Instagram
+USR_0085,First-Year,Instagram
+USR_0086,First-Year,LinkedIn
+USR_0087,Senior,LinkedIn
+USR_0088,Senior,WhatsApp
+USR_0089,First-Year,WhatsApp
+USR_0090,First-Year,LinkedIn
+USR_0091,Working Pro,WhatsApp
+USR_0092,First-Year,WhatsApp
+USR_0093,First-Year,LinkedIn
+USR_0094,Senior,Instagram
+USR_0095,Working Pro,Campus Poster
+USR_0096,First-Year,Campus Poster
+USR_0097,Senior,LinkedIn
+USR_0098,Senior,LinkedIn
+USR_0099,First-Year,LinkedIn
+USR_0100,Senior,Instagram
+USR_0101,First-Year,WhatsApp
+USR_0102,Senior,LinkedIn
+USR_0103,Senior,Instagram
+USR_0104,Senior,WhatsApp
+USR_0105,First-Year,LinkedIn
+USR_0106,Working Pro,LinkedIn
+USR_0107,First-Year,WhatsApp
+USR_0108,First-Year,WhatsApp
+USR_0109,First-Year,WhatsApp
+USR_0110,Senior,WhatsApp
+USR_0111,Senior,WhatsApp
+USR_0112,First-Year,Instagram
+USR_0113,Senior,WhatsApp
+USR_0114,First-Year,LinkedIn
+USR_0115,Senior,WhatsApp
+USR_0116,First-Year,Campus Poster
+USR_0117,Senior,WhatsApp
+USR_0118,First-Year,LinkedIn
+USR_0119,Working Pro,Instagram
+USR_0120,First-Year,Instagram
+USR_0121,First-Year,WhatsApp
+USR_0122,First-Year,Instagram
+USR_0123,Working Pro,LinkedIn
+USR_0124,Working Pro,LinkedIn
+USR_0125,First-Year,WhatsApp
+USR_0126,Senior,WhatsApp
+USR_0127,Working Pro,Instagram
+USR_0128,Senior,LinkedIn
+USR_0129,Senior,LinkedIn
+USR_0130,First-Year,Instagram
+USR_0131,First-Year,Instagram
+USR_0132,Working Pro,WhatsApp
+USR_0133,Working Pro,LinkedIn
+USR_0134,Senior,WhatsApp
+USR_0135,First-Year,Instagram
+USR_0136,First-Year,LinkedIn
+USR_0137,Senior,Campus Poster
+USR_0138,Working Pro,WhatsApp
+USR_0139,Working Pro,WhatsApp
+USR_0140,Senior,WhatsApp
+USR_0141,Senior,WhatsApp
+USR_0142,First-Year,WhatsApp
+USR_0143,First-Year,Campus Poster
+USR_0144,Working Pro,WhatsApp
+USR_0145,Senior,WhatsApp
+USR_0146,First-Year,Instagram
+USR_0147,First-Year,LinkedIn
+USR_0148,Senior,Instagram
+USR_0149,First-Year,WhatsApp
+USR_0150,First-Year,LinkedIn
+USR_0151,Senior,WhatsApp
+USR_0152,Senior,WhatsApp
+USR_0153,Senior,Campus Poster
+USR_0154,First-Year,WhatsApp
+USR_0155,Senior,LinkedIn
+USR_0156,First-Year,LinkedIn
+USR_0157,First-Year,WhatsApp
+USR_0158,Senior,Instagram
+USR_0159,Senior,WhatsApp
+USR_0160,Working Pro,LinkedIn
+USR_0161,Senior,Campus Poster
+USR_0162,Senior,LinkedIn
+USR_0163,First-Year,Campus Poster
+USR_0164,First-Year,WhatsApp
+USR_0165,First-Year,LinkedIn
+USR_0166,First-Year,WhatsApp
+USR_0167,Working Pro,Instagram
+USR_0168,First-Year,Campus Poster
+USR_0169,Working Pro,WhatsApp
+USR_0170,Senior,LinkedIn
+USR_0171,Senior,WhatsApp
+USR_0172,Senior,LinkedIn
+USR_0173,Senior,LinkedIn
+USR_0174,Senior,Campus Poster
+USR_0175,First-Year,LinkedIn
+USR_0176,Senior,WhatsApp
+USR_0177,First-Year,WhatsApp
+USR_0178,First-Year,WhatsApp
+USR_0179,Senior,WhatsApp
+USR_0180,First-Year,WhatsApp
+USR_0181,Working Pro,Instagram
+USR_0182,Working Pro,LinkedIn
+USR_0183,Working Pro,LinkedIn
+USR_0184,First-Year,WhatsApp
+USR_0185,First-Year,Instagram
+USR_0186,Working Pro,Instagram
+USR_0187,First-Year,WhatsApp
+USR_0188,Working Pro,Instagram
+USR_0189,Working Pro,LinkedIn
+USR_0190,Working Pro,WhatsApp
+USR_0191,First-Year,LinkedIn
+USR_0192,First-Year,LinkedIn
+USR_0193,Working Pro,WhatsApp
+USR_0194,First-Year,Campus Poster
+USR_0195,First-Year,Instagram
+USR_0196,Senior,LinkedIn
+USR_0197,Working Pro,LinkedIn
+USR_0198,Senior,LinkedIn
+USR_0199,Senior,LinkedIn
+USR_0200,First-Year,LinkedIn
+USR_0201,Senior,WhatsApp
+USR_0202,Working Pro,LinkedIn
+USR_0203,First-Year,Instagram
+USR_0204,Senior,LinkedIn
+USR_0205,Working Pro,WhatsApp
+USR_0206,Senior,Instagram
+USR_0207,Senior,WhatsApp
+USR_0208,Senior,WhatsApp
+USR_0209,First-Year,WhatsApp
+USR_0210,First-Year,WhatsApp
+USR_0211,Working Pro,Instagram
+USR_0212,Working Pro,LinkedIn
+USR_0213,Working Pro,WhatsApp
+USR_0214,Working Pro,Instagram
+USR_0215,Senior,Instagram
+USR_0216,Senior,Instagram
+USR_0217,Senior,WhatsApp
+USR_0218,Senior,LinkedIn
+USR_0219,Senior,Campus Poster
+USR_0220,Senior,Instagram
+USR_0221,Working Pro,WhatsApp
+USR_0222,First-Year,WhatsApp
+USR_0223,First-Year,LinkedIn
+USR_0224,First-Year,Campus Poster
+USR_0225,Senior,LinkedIn
+USR_0226,First-Year,LinkedIn
+USR_0227,Senior,WhatsApp
+USR_0228,Senior,LinkedIn
+USR_0229,First-Year,Instagram
+USR_0230,Senior,WhatsApp
+USR_0231,First-Year,Instagram
+USR_0232,First-Year,Campus Poster
+USR_0233,Working Pro,WhatsApp
+USR_0234,First-Year,LinkedIn
+USR_0235,First-Year,WhatsApp
+USR_0236,Senior,Instagram
+USR_0237,Senior,LinkedIn
+USR_0238,First-Year,LinkedIn
+USR_0239,Senior,Instagram
+USR_0240,First-Year,WhatsApp
+USR_0241,First-Year,Campus Poster
+USR_0242,Senior,LinkedIn
+USR_0243,Senior,WhatsApp
+USR_0244,Senior,LinkedIn
+USR_0245,Senior,Instagram
+USR_0246,Working Pro,WhatsApp
+USR_0247,Senior,Instagram
+USR_0248,First-Year,Campus Poster
+USR_0249,Senior,WhatsApp
+USR_0250,First-Year,Campus Poster
+USR_0251,First-Year,WhatsApp
+USR_0252,First-Year,WhatsApp
+USR_0253,First-Year,WhatsApp
+USR_0254,Working Pro,Instagram
+USR_0255,Working Pro,LinkedIn
+USR_0256,Senior,WhatsApp
+USR_0257,First-Year,LinkedIn
+USR_0258,First-Year,LinkedIn
+USR_0259,First-Year,WhatsApp
+USR_0260,First-Year,Instagram
+USR_0261,Senior,Instagram
+USR_0262,Senior,LinkedIn
+USR_0263,Senior,Campus Poster
+USR_0264,First-Year,LinkedIn
+USR_0265,Working Pro,Campus Poster
+USR_0266,Senior,LinkedIn
+USR_0267,Senior,LinkedIn
+USR_0268,Senior,WhatsApp
+USR_0269,First-Year,Instagram
+USR_0270,First-Year,LinkedIn
+USR_0271,First-Year,WhatsApp
+USR_0272,Senior,WhatsApp
+USR_0273,First-Year,LinkedIn
+USR_0274,First-Year,LinkedIn
+USR_0275,First-Year,Instagram
+USR_0276,First-Year,Instagram
+USR_0277,Working Pro,WhatsApp
+USR_0278,Senior,Instagram
+USR_0279,Senior,WhatsApp
+USR_0280,First-Year,Instagram
+USR_0281,Senior,Instagram
+USR_0282,Senior,LinkedIn
+USR_0283,First-Year,Instagram
+USR_0284,First-Year,WhatsApp
+USR_0285,First-Year,LinkedIn
+USR_0286,Senior,Instagram
+USR_0287,Senior,LinkedIn
+USR_0288,First-Year,WhatsApp
+USR_0289,First-Year,LinkedIn
+USR_0290,Senior,Instagram
+USR_0291,Senior,WhatsApp
+USR_0292,Working Pro,WhatsApp
+USR_0293,Senior,Instagram
+USR_0294,First-Year,Instagram
+USR_0295,First-Year,WhatsApp
+USR_0296,Senior,WhatsApp
+USR_0297,First-Year,WhatsApp
+USR_0298,Senior,WhatsApp
+USR_0299,Working Pro,LinkedIn
+USR_0300,Senior,Instagram
+USR_0301,First-Year,LinkedIn
+USR_0302,Senior,LinkedIn
+USR_0303,Senior,WhatsApp
+USR_0304,Senior,Instagram
+USR_0305,Working Pro,LinkedIn
+USR_0306,First-Year,Campus Poster
+USR_0307,Working Pro,LinkedIn
+USR_0308,Working Pro,WhatsApp
+USR_0309,First-Year,LinkedIn
+USR_0310,First-Year,WhatsApp
+USR_0311,First-Year,LinkedIn
+USR_0312,First-Year,WhatsApp
+USR_0313,First-Year,WhatsApp
+USR_0314,Senior,Instagram
+USR_0315,First-Year,WhatsApp
+USR_0316,First-Year,Instagram
+USR_0317,Working Pro,WhatsApp
+USR_0318,First-Year,LinkedIn
+USR_0319,Working Pro,LinkedIn
+USR_0320,First-Year,LinkedIn
+USR_0321,First-Year,WhatsApp
+USR_0322,Senior,WhatsApp
+USR_0323,Senior,WhatsApp
+USR_0324,Working Pro,WhatsApp
+USR_0325,Senior,LinkedIn
+USR_0326,Working Pro,Campus Poster
+USR_0327,First-Year,Instagram
+USR_0328,First-Year,Instagram
+USR_0329,Senior,Instagram
+USR_0330,Working Pro,LinkedIn
+USR_0331,Working Pro,WhatsApp
+USR_0332,First-Year,Campus Poster
+USR_0333,First-Year,LinkedIn
+USR_0334,Senior,LinkedIn
+USR_0335,First-Year,WhatsApp
+USR_0336,Working Pro,LinkedIn
+USR_0337,Working Pro,LinkedIn
+USR_0338,First-Year,Instagram
+USR_0339,Senior,LinkedIn
+USR_0340,Senior,WhatsApp
+USR_0341,First-Year,Campus Poster
+USR_0342,Working Pro,WhatsApp
+USR_0343,Senior,LinkedIn
+USR_0344,Working Pro,WhatsApp
+USR_0345,First-Year,Instagram
+USR_0346,Working Pro,Campus Poster
+USR_0347,First-Year,WhatsApp
+USR_0348,First-Year,Instagram
+USR_0349,Working Pro,WhatsApp
+USR_0350,First-Year,Campus Poster
+USR_0351,First-Year,Instagram
+USR_0352,Working Pro,Instagram
+USR_0353,Working Pro,WhatsApp
+USR_0354,Senior,Campus Poster
+USR_0355,Senior,Instagram
+USR_0356,First-Year,WhatsApp
+USR_0357,First-Year,Instagram
+USR_0358,First-Year,WhatsApp
+USR_0359,Senior,Instagram
+USR_0360,Senior,WhatsApp
+USR_0361,Senior,Instagram
+USR_0362,Senior,LinkedIn
+USR_0363,First-Year,WhatsApp
+USR_0364,Senior,WhatsApp
+USR_0365,First-Year,WhatsApp
+USR_0366,Senior,LinkedIn
+USR_0367,First-Year,WhatsApp
+USR_0368,Working Pro,LinkedIn
+USR_0369,First-Year,WhatsApp
+USR_0370,First-Year,WhatsApp
+USR_0371,First-Year,Instagram
+USR_0372,Senior,WhatsApp
+USR_0373,Senior,Campus Poster
+USR_0374,First-Year,Instagram
+USR_0375,First-Year,LinkedIn
+USR_0376,Senior,LinkedIn
+USR_0377,First-Year,Instagram
+USR_0378,Working Pro,WhatsApp
+USR_0379,Senior,WhatsApp
+USR_0380,First-Year,WhatsApp
+USR_0381,First-Year,Instagram
+USR_0382,Working Pro,WhatsApp
+USR_0383,First-Year,LinkedIn
+USR_0384,First-Year,Campus Poster
+USR_0385,Working Pro,Instagram
+USR_0386,Working Pro,LinkedIn
+USR_0387,Working Pro,WhatsApp
+USR_0388,Senior,Instagram
+USR_0389,First-Year,LinkedIn
+USR_0390,First-Year,WhatsApp
+USR_0391,Senior,WhatsApp
+USR_0392,Senior,Campus Poster
+USR_0393,First-Year,LinkedIn
+USR_0394,Working Pro,Instagram
+USR_0395,First-Year,Instagram
+USR_0396,Senior,LinkedIn
+USR_0397,First-Year,LinkedIn
+USR_0398,Senior,LinkedIn
+USR_0399,First-Year,WhatsApp
+USR_0400,First-Year,LinkedIn
+USR_0401,First-Year,Instagram
+USR_0402,Senior,LinkedIn
+USR_0403,Senior,Instagram
+USR_0404,Senior,LinkedIn
+USR_0405,Working Pro,LinkedIn
+USR_0406,First-Year,LinkedIn
+USR_0407,First-Year,LinkedIn
+USR_0408,Working Pro,Instagram
+USR_0409,First-Year,WhatsApp
+USR_0410,Working Pro,LinkedIn
+USR_0411,First-Year,WhatsApp
+USR_0412,Working Pro,WhatsApp
+USR_0413,First-Year,LinkedIn
+USR_0414,Working Pro,LinkedIn
+USR_0415,Senior,Campus Poster
+USR_0416,Working Pro,LinkedIn
+USR_0417,First-Year,Instagram
+USR_0418,Senior,LinkedIn
+USR_0419,Working Pro,LinkedIn
+USR_0420,Senior,WhatsApp
+USR_0421,Senior,WhatsApp
+USR_0422,Senior,WhatsApp
+USR_0423,Senior,LinkedIn
+USR_0424,Senior,WhatsApp
+USR_0425,Senior,WhatsApp
+USR_0426,Working Pro,WhatsApp
+USR_0427,First-Year,Campus Poster
+USR_0428,First-Year,WhatsApp
+USR_0429,Working Pro,LinkedIn
+USR_0430,Working Pro,WhatsApp
+USR_0431,Senior,LinkedIn
+USR_0432,Senior,WhatsApp
+USR_0433,First-Year,WhatsApp
+USR_0434,First-Year,LinkedIn
+USR_0435,Senior,WhatsApp
+USR_0436,First-Year,WhatsApp
+USR_0437,Senior,WhatsApp
+USR_0438,First-Year,WhatsApp
+USR_0439,Working Pro,WhatsApp
+USR_0440,Working Pro,WhatsApp
+USR_0441,Senior,Instagram
+USR_0442,Senior,LinkedIn
+USR_0443,First-Year,LinkedIn
+USR_0444,Working Pro,WhatsApp
+USR_0445,Senior,Campus Poster
+USR_0446,First-Year,WhatsApp
+USR_0447,Working Pro,WhatsApp
+USR_0448,Working Pro,LinkedIn
+USR_0449,Working Pro,WhatsApp
+USR_0450,Senior,WhatsApp
+USR_0451,Senior,LinkedIn
+USR_0452,First-Year,Instagram
+USR_0453,Working Pro,LinkedIn
+USR_0454,Working Pro,Instagram
+USR_0455,First-Year,Campus Poster
+USR_0456,First-Year,WhatsApp
+USR_0457,First-Year,WhatsApp
+USR_0458,Working Pro,WhatsApp
+USR_0459,Working Pro,LinkedIn
+USR_0460,First-Year,LinkedIn
+USR_0461,Senior,Campus Poster
+USR_0462,First-Year,Instagram
+USR_0463,Working Pro,LinkedIn
+USR_0464,Working Pro,WhatsApp
+USR_0465,Working Pro,Instagram
+USR_0466,Senior,Campus Poster
+USR_0467,First-Year,Instagram
+USR_0468,First-Year,WhatsApp
+USR_0469,First-Year,LinkedIn
+USR_0470,Working Pro,WhatsApp
+USR_0471,Working Pro,WhatsApp
+USR_0472,Working Pro,WhatsApp
+USR_0473,Working Pro,LinkedIn
+USR_0474,Senior,LinkedIn
+USR_0475,Senior,WhatsApp
+USR_0476,Working Pro,WhatsApp
+USR_0477,Working Pro,LinkedIn
+USR_0478,First-Year,WhatsApp
+USR_0479,Senior,WhatsApp
+USR_0480,First-Year,LinkedIn
+USR_0481,Working Pro,Instagram
+USR_0482,Senior,WhatsApp
+USR_0483,First-Year,WhatsApp
+USR_0484,Senior,WhatsApp
+USR_0485,Senior,Campus Poster
+USR_0486,First-Year,LinkedIn
+USR_0487,First-Year,LinkedIn
+USR_0488,Senior,WhatsApp
+USR_0489,Senior,LinkedIn
+USR_0490,Senior,WhatsApp
+USR_0491,Senior,LinkedIn
+USR_0492,Working Pro,Campus Poster
+USR_0493,Senior,LinkedIn
+USR_0494,Senior,Instagram
+USR_0495,Working Pro,Instagram
+USR_0496,First-Year,WhatsApp
+USR_0497,First-Year,Campus Poster
+USR_0498,First-Year,WhatsApp
+USR_0499,Senior,LinkedIn
+USR_0500,Senior,WhatsApp
+USR_0501,Senior,WhatsApp
+USR_0502,First-Year,LinkedIn
+USR_0503,First-Year,WhatsApp
+USR_0504,First-Year,LinkedIn
+USR_0505,First-Year,LinkedIn
+USR_0506,Senior,WhatsApp
+USR_0507,First-Year,WhatsApp
+USR_0508,First-Year,LinkedIn
+USR_0509,Working Pro,WhatsApp
+USR_0510,First-Year,Instagram
+USR_0511,Senior,LinkedIn
+USR_0512,Senior,Instagram
+USR_0513,First-Year,LinkedIn
+USR_0514,Senior,LinkedIn
+USR_0515,Working Pro,LinkedIn
+USR_0516,Working Pro,WhatsApp
+USR_0517,First-Year,WhatsApp
+USR_0518,Working Pro,Instagram
+USR_0519,Senior,LinkedIn
+USR_0520,First-Year,Instagram
+USR_0521,Senior,Instagram
+USR_0522,Working Pro,Instagram
+USR_0523,Senior,Campus Poster
+USR_0524,First-Year,LinkedIn
+USR_0525,Senior,WhatsApp
+USR_0526,First-Year,LinkedIn
+USR_0527,First-Year,WhatsApp
+USR_0528,First-Year,LinkedIn
+USR_0529,First-Year,Instagram
+USR_0530,First-Year,LinkedIn
+USR_0531,First-Year,WhatsApp
+USR_0532,Senior,WhatsApp
+USR_0533,First-Year,LinkedIn
+USR_0534,First-Year,WhatsApp
+USR_0535,Working Pro,Instagram
+USR_0536,Senior,WhatsApp
+USR_0537,Senior,WhatsApp
+USR_0538,First-Year,WhatsApp
+USR_0539,First-Year,LinkedIn
+USR_0540,First-Year,LinkedIn
+USR_0541,First-Year,WhatsApp
+USR_0542,First-Year,WhatsApp
+USR_0543,First-Year,LinkedIn
+USR_0544,First-Year,WhatsApp
+USR_0545,First-Year,LinkedIn
+USR_0546,Senior,LinkedIn
+USR_0547,First-Year,WhatsApp
+USR_0548,First-Year,WhatsApp
+USR_0549,Senior,Campus Poster
+USR_0550,Senior,LinkedIn
+USR_0551,First-Year,LinkedIn
+USR_0552,Senior,WhatsApp
+USR_0553,Senior,LinkedIn
+USR_0554,First-Year,WhatsApp
+USR_0555,Working Pro,LinkedIn
+USR_0556,Working Pro,Campus Poster
+USR_0557,First-Year,WhatsApp
+USR_0558,First-Year,WhatsApp
+USR_0559,Working Pro,WhatsApp
+USR_0560,Senior,WhatsApp
+USR_0561,First-Year,WhatsApp
+USR_0562,First-Year,WhatsApp
+USR_0563,First-Year,Instagram
+USR_0564,Senior,LinkedIn
+USR_0565,Senior,WhatsApp
+USR_0566,First-Year,Campus Poster
+USR_0567,Senior,WhatsApp
+USR_0568,Senior,Campus Poster
+USR_0569,First-Year,WhatsApp
+USR_0570,First-Year,Instagram
+USR_0571,Senior,LinkedIn
+USR_0572,Working Pro,Instagram
+USR_0573,Senior,Campus Poster
+USR_0574,Senior,WhatsApp
+USR_0575,First-Year,Campus Poster
+USR_0576,First-Year,WhatsApp
+USR_0577,Senior,WhatsApp
+USR_0578,First-Year,WhatsApp
+USR_0579,First-Year,LinkedIn
+USR_0580,First-Year,WhatsApp
+USR_0581,First-Year,LinkedIn
+USR_0582,First-Year,LinkedIn
+USR_0583,First-Year,Instagram
+USR_0584,First-Year,Instagram
+USR_0585,First-Year,LinkedIn
+USR_0586,Working Pro,WhatsApp
+USR_0587,Senior,WhatsApp
+USR_0588,Senior,WhatsApp
+USR_0589,Senior,WhatsApp
+USR_0590,Senior,WhatsApp
+USR_0591,First-Year,WhatsApp
+USR_0592,Senior,Campus Poster
+USR_0593,Senior,LinkedIn
+USR_0594,Senior,WhatsApp
+USR_0595,First-Year,LinkedIn
+USR_0596,First-Year,WhatsApp
+USR_0597,First-Year,LinkedIn
+USR_0598,First-Year,LinkedIn
+USR_0599,Senior,LinkedIn
+USR_0600,Senior,LinkedIn
+USR_0601,First-Year,Campus Poster
+USR_0602,Working Pro,Instagram
+USR_0603,Senior,LinkedIn
+USR_0604,First-Year,LinkedIn
+USR_0605,First-Year,LinkedIn
+USR_0606,First-Year,WhatsApp
+USR_0607,First-Year,WhatsApp
+USR_0608,First-Year,WhatsApp
+USR_0609,First-Year,LinkedIn
+USR_0610,First-Year,LinkedIn
+USR_0611,First-Year,WhatsApp
+USR_0612,Working Pro,Campus Poster
+USR_0613,First-Year,Campus Poster
+USR_0614,Senior,Instagram
+USR_0615,First-Year,LinkedIn
+USR_0616,Working Pro,Instagram
+USR_0617,First-Year,WhatsApp
+USR_0618,First-Year,Instagram
+USR_0619,Working Pro,WhatsApp
+USR_0620,Working Pro,Instagram
+USR_0621,Working Pro,WhatsApp
+USR_0622,First-Year,Instagram
+USR_0623,First-Year,Campus Poster
+USR_0624,Senior,WhatsApp
+USR_0625,Working Pro,LinkedIn
+USR_0626,Senior,Campus Poster
+USR_0627,Senior,LinkedIn
+USR_0628,First-Year,Instagram
+USR_0629,Senior,LinkedIn
+USR_0630,First-Year,WhatsApp
+USR_0631,First-Year,WhatsApp
+USR_0632,First-Year,WhatsApp
+USR_0633,Senior,Instagram
+USR_0634,First-Year,WhatsApp
+USR_0635,First-Year,LinkedIn
+USR_0636,Senior,LinkedIn
+USR_0637,First-Year,LinkedIn
+USR_0638,Senior,Instagram
+USR_0639,First-Year,Campus Poster
+USR_0640,Senior,LinkedIn
+USR_0641,Senior,Instagram
+USR_0642,First-Year,Instagram
+USR_0643,First-Year,LinkedIn
+USR_0644,First-Year,Campus Poster
+USR_0645,First-Year,WhatsApp
+USR_0646,Working Pro,WhatsApp
+USR_0647,First-Year,Instagram
+USR_0648,Working Pro,LinkedIn
+USR_0649,First-Year,Instagram
+USR_0650,Senior,Instagram
+USR_0651,Senior,WhatsApp
+USR_0652,Senior,Instagram
+USR_0653,Senior,LinkedIn
+USR_0654,First-Year,LinkedIn
+USR_0655,First-Year,LinkedIn
+USR_0656,Working Pro,Campus Poster
+USR_0657,Working Pro,WhatsApp
+USR_0658,Working Pro,LinkedIn
+USR_0659,First-Year,LinkedIn
+USR_0660,Senior,Instagram
+USR_0661,Working Pro,LinkedIn
+USR_0662,First-Year,WhatsApp
+USR_0663,First-Year,WhatsApp
+USR_0664,Senior,WhatsApp
+USR_0665,Senior,Instagram
+USR_0666,Working Pro,WhatsApp
+USR_0667,First-Year,WhatsApp
+USR_0668,Senior,Campus Poster
+USR_0669,First-Year,WhatsApp
+USR_0670,First-Year,Campus Poster
+USR_0671,First-Year,LinkedIn
+USR_0672,Working Pro,Instagram
+USR_0673,Senior,WhatsApp
+USR_0674,Senior,WhatsApp
+USR_0675,First-Year,Instagram
+USR_0676,Working Pro,Instagram
+USR_0677,First-Year,Instagram
+USR_0678,Working Pro,WhatsApp
+USR_0679,First-Year,Instagram
+USR_0680,First-Year,Instagram
+USR_0681,Senior,LinkedIn
+USR_0682,First-Year,Instagram
+USR_0683,Senior,Instagram
+USR_0684,Senior,LinkedIn
+USR_0685,First-Year,WhatsApp
+USR_0686,Working Pro,LinkedIn
+USR_0687,First-Year,WhatsApp
+USR_0688,Senior,LinkedIn
+USR_0689,Working Pro,LinkedIn
+USR_0690,Senior,WhatsApp
+USR_0691,First-Year,WhatsApp
+USR_0692,Working Pro,WhatsApp
+USR_0693,Senior,Instagram
+USR_0694,First-Year,Campus Poster
+USR_0695,First-Year,WhatsApp
+USR_0696,Senior,Campus Poster
+USR_0697,Senior,LinkedIn
+USR_0698,Senior,WhatsApp
+USR_0699,Working Pro,WhatsApp
+USR_0700,Senior,LinkedIn
+USR_0701,First-Year,Instagram
+USR_0702,First-Year,Instagram
+USR_0703,First-Year,WhatsApp
+USR_0704,Senior,WhatsApp
+USR_0705,First-Year,LinkedIn
+USR_0706,Senior,WhatsApp
+USR_0707,Senior,WhatsApp
+USR_0708,Working Pro,WhatsApp
+USR_0709,First-Year,Instagram
+USR_0710,Working Pro,Campus Poster
+USR_0711,First-Year,LinkedIn
+USR_0712,Working Pro,Campus Poster
+USR_0713,First-Year,WhatsApp
+USR_0714,First-Year,LinkedIn
+USR_0715,Senior,WhatsApp
+USR_0716,First-Year,LinkedIn
+USR_0717,First-Year,Campus Poster
+USR_0718,Senior,LinkedIn
+USR_0719,Senior,WhatsApp
+USR_0720,Senior,LinkedIn
+USR_0721,Senior,WhatsApp
+USR_0722,Senior,Instagram
+USR_0723,First-Year,LinkedIn
+USR_0724,First-Year,LinkedIn
+USR_0725,First-Year,LinkedIn
+USR_0726,Working Pro,LinkedIn
+USR_0727,Senior,WhatsApp
+USR_0728,First-Year,LinkedIn
+USR_0729,Senior,WhatsApp
+USR_0730,Working Pro,Instagram
+USR_0731,First-Year,Instagram
+USR_0732,Senior,Instagram
+USR_0733,Senior,LinkedIn
+USR_0734,Senior,LinkedIn
+USR_0735,First-Year,WhatsApp
+USR_0736,Working Pro,Instagram
+USR_0737,Working Pro,WhatsApp
+USR_0738,Senior,LinkedIn
+USR_0739,Senior,WhatsApp
+USR_0740,Working Pro,WhatsApp
+USR_0741,Senior,LinkedIn
+USR_0742,First-Year,WhatsApp
+USR_0743,Senior,Instagram
+USR_0744,Senior,WhatsApp
+USR_0745,First-Year,WhatsApp
+USR_0746,Senior,LinkedIn
+USR_0747,Working Pro,WhatsApp
+USR_0748,Working Pro,WhatsApp
+USR_0749,Senior,Instagram
+USR_0750,First-Year,WhatsApp
+USR_0751,Working Pro,Instagram
+USR_0752,Working Pro,WhatsApp
+USR_0753,First-Year,WhatsApp
+USR_0754,Working Pro,Instagram
+USR_0755,Working Pro,WhatsApp
+USR_0756,Senior,WhatsApp
+USR_0757,Senior,WhatsApp
+USR_0758,First-Year,WhatsApp
+USR_0759,First-Year,Instagram
+USR_0760,First-Year,WhatsApp
+USR_0761,Working Pro,Instagram
+USR_0762,First-Year,Instagram
+USR_0763,First-Year,LinkedIn
+USR_0764,First-Year,Campus Poster
+USR_0765,Senior,WhatsApp
+USR_0766,Working Pro,Campus Poster
+USR_0767,First-Year,WhatsApp
+USR_0768,First-Year,LinkedIn
+USR_0769,Senior,LinkedIn
+USR_0770,Senior,WhatsApp
+USR_0771,First-Year,LinkedIn
+USR_0772,Senior,Instagram
+USR_0773,First-Year,WhatsApp
+USR_0774,First-Year,WhatsApp
+USR_0775,Senior,Instagram
+USR_0776,First-Year,LinkedIn
+USR_0777,Working Pro,Campus Poster
+USR_0778,First-Year,Instagram
+USR_0779,Senior,Campus Poster
+USR_0780,Senior,Instagram
+USR_0781,First-Year,WhatsApp
+USR_0782,Senior,WhatsApp
+USR_0783,First-Year,Instagram
+USR_0784,Working Pro,LinkedIn
+USR_0785,First-Year,WhatsApp
+USR_0786,First-Year,WhatsApp
+USR_0787,First-Year,Campus Poster
+USR_0788,Working Pro,LinkedIn
+USR_0789,Senior,LinkedIn
+USR_0790,Senior,LinkedIn
+USR_0791,First-Year,WhatsApp
+USR_0792,Senior,WhatsApp
+USR_0793,First-Year,WhatsApp
+USR_0794,Working Pro,WhatsApp
+USR_0795,First-Year,Instagram
+USR_0796,First-Year,LinkedIn
+USR_0797,First-Year,Instagram
+USR_0798,Senior,Instagram
+USR_0799,Senior,WhatsApp
+USR_0800,First-Year,LinkedIn
+USR_0801,Senior,LinkedIn
+USR_0802,Senior,Instagram
+USR_0803,Senior,WhatsApp
+USR_0804,First-Year,LinkedIn
+USR_0805,First-Year,LinkedIn
+USR_0806,Senior,WhatsApp
+USR_0807,First-Year,WhatsApp
+USR_0808,First-Year,LinkedIn
+USR_0809,Working Pro,Instagram
+USR_0810,Working Pro,WhatsApp
+USR_0811,First-Year,LinkedIn
+USR_0812,First-Year,WhatsApp
+USR_0813,Senior,Instagram
+USR_0814,First-Year,WhatsApp
+USR_0815,First-Year,Instagram
+USR_0816,First-Year,WhatsApp
+USR_0817,Senior,WhatsApp
+USR_0818,Senior,WhatsApp
+USR_0819,First-Year,WhatsApp
+USR_0820,First-Year,LinkedIn
+USR_0821,First-Year,WhatsApp
+USR_0822,Senior,Instagram
+USR_0823,First-Year,WhatsApp
+USR_0824,First-Year,WhatsApp
+USR_0825,Senior,WhatsApp
+USR_0826,First-Year,WhatsApp
+USR_0827,Senior,WhatsApp
+USR_0828,First-Year,LinkedIn
+USR_0829,First-Year,LinkedIn
+USR_0830,First-Year,LinkedIn
+USR_0831,Senior,LinkedIn
+USR_0832,Working Pro,LinkedIn
+USR_0833,Working Pro,WhatsApp
+USR_0834,First-Year,LinkedIn
+USR_0835,Senior,Campus Poster
+USR_0836,First-Year,LinkedIn
+USR_0837,First-Year,LinkedIn
+USR_0838,Working Pro,WhatsApp
+USR_0839,First-Year,Instagram
+USR_0840,First-Year,Instagram
+USR_0841,First-Year,LinkedIn
+USR_0842,First-Year,Campus Poster
+USR_0843,First-Year,WhatsApp
+USR_0844,Senior,WhatsApp
+USR_0845,First-Year,Instagram
+USR_0846,Working Pro,Instagram
+USR_0847,Working Pro,WhatsApp
+USR_0848,First-Year,WhatsApp
+USR_0849,First-Year,WhatsApp
+USR_0850,First-Year,WhatsApp
+USR_0851,Senior,Instagram
+USR_0852,First-Year,LinkedIn
+USR_0853,Senior,WhatsApp
+USR_0854,First-Year,WhatsApp
+USR_0855,Senior,WhatsApp
+USR_0856,First-Year,WhatsApp
+USR_0857,First-Year,LinkedIn
+USR_0858,Working Pro,Campus Poster
+USR_0859,Senior,Instagram
+USR_0860,First-Year,WhatsApp
+USR_0861,Working Pro,Instagram
+USR_0862,Senior,Instagram
+USR_0863,Working Pro,Instagram
+USR_0864,Senior,LinkedIn
+USR_0865,First-Year,WhatsApp
+USR_0866,First-Year,WhatsApp
+USR_0867,First-Year,WhatsApp
+USR_0868,Senior,WhatsApp
+USR_0869,Senior,WhatsApp
+USR_0870,First-Year,LinkedIn
+USR_0871,First-Year,Instagram
+USR_0872,Working Pro,LinkedIn
+USR_0873,Working Pro,WhatsApp
+USR_0874,Senior,Campus Poster
+USR_0875,First-Year,Campus Poster
+USR_0876,First-Year,Instagram
+USR_0877,First-Year,Campus Poster
+USR_0878,Working Pro,LinkedIn
+USR_0879,First-Year,Campus Poster
+USR_0880,Senior,WhatsApp
+USR_0881,First-Year,WhatsApp
+USR_0882,Senior,WhatsApp
+USR_0883,Senior,WhatsApp
+USR_0884,Working Pro,WhatsApp
+USR_0885,First-Year,LinkedIn
+USR_0886,First-Year,Instagram
+USR_0887,First-Year,LinkedIn
+USR_0888,Working Pro,WhatsApp
+USR_0889,Working Pro,Instagram
+USR_0890,Senior,LinkedIn
+USR_0891,Senior,WhatsApp
+USR_0892,Senior,LinkedIn
+USR_0893,First-Year,WhatsApp
+USR_0894,Working Pro,WhatsApp
+USR_0895,First-Year,Campus Poster
+USR_0896,First-Year,WhatsApp
+USR_0897,Senior,LinkedIn
+USR_0898,First-Year,Instagram
+USR_0899,First-Year,Instagram
+USR_0900,Senior,WhatsApp
+USR_0901,First-Year,WhatsApp
+USR_0902,Senior,WhatsApp
+USR_0903,First-Year,LinkedIn
+USR_0904,First-Year,LinkedIn
+USR_0905,First-Year,WhatsApp
+USR_0906,First-Year,Campus Poster
+USR_0907,Senior,LinkedIn
+USR_0908,First-Year,WhatsApp
+USR_0909,Senior,LinkedIn
+USR_0910,Senior,LinkedIn
+USR_0911,Senior,WhatsApp
+USR_0912,Working Pro,WhatsApp
+USR_0913,Senior,Instagram
+USR_0914,First-Year,LinkedIn
+USR_0915,First-Year,LinkedIn
+USR_0916,First-Year,LinkedIn
+USR_0917,Senior,WhatsApp
+USR_0918,First-Year,WhatsApp
+USR_0919,Senior,LinkedIn
+USR_0920,Senior,WhatsApp
+USR_0921,First-Year,WhatsApp
+USR_0922,Senior,Instagram
+USR_0923,First-Year,Campus Poster
+USR_0924,First-Year,Instagram
+USR_0925,Senior,Instagram
+USR_0926,Senior,WhatsApp
+USR_0927,Senior,Campus Poster
+USR_0928,First-Year,WhatsApp
+USR_0929,First-Year,Campus Poster
+USR_0930,Working Pro,Campus Poster
+USR_0931,Senior,Instagram
+USR_0932,Senior,Campus Poster
+USR_0933,First-Year,LinkedIn
+USR_0934,Senior,WhatsApp
+USR_0935,First-Year,LinkedIn
+USR_0936,First-Year,LinkedIn
+USR_0937,Working Pro,WhatsApp
+USR_0938,First-Year,LinkedIn
+USR_0939,Working Pro,Campus Poster
+USR_0940,First-Year,WhatsApp
+USR_0941,First-Year,Instagram
+USR_0942,Senior,Campus Poster
+USR_0943,Working Pro,Campus Poster
+USR_0944,Senior,Campus Poster
+USR_0945,Working Pro,LinkedIn
+USR_0946,Senior,Campus Poster
+USR_0947,Senior,Instagram
+USR_0948,Working Pro,WhatsApp
+USR_0949,First-Year,LinkedIn
+USR_0950,Senior,Instagram
+USR_0951,First-Year,WhatsApp
+USR_0952,Working Pro,LinkedIn
+USR_0953,Working Pro,LinkedIn
+USR_0954,First-Year,WhatsApp
+USR_0955,Senior,LinkedIn
+USR_0956,Working Pro,Instagram
+USR_0957,First-Year,LinkedIn
+USR_0958,Senior,WhatsApp
+USR_0959,Working Pro,WhatsApp
+USR_0960,First-Year,WhatsApp
+USR_0961,Senior,Campus Poster
+USR_0962,First-Year,WhatsApp
+USR_0963,Working Pro,LinkedIn
+USR_0964,Working Pro,WhatsApp
+USR_0965,Working Pro,WhatsApp
+USR_0966,Senior,Instagram
+USR_0967,Working Pro,Instagram
+USR_0968,Working Pro,WhatsApp
+USR_0969,First-Year,LinkedIn
+USR_0970,Working Pro,WhatsApp
+USR_0971,First-Year,LinkedIn
+USR_0972,Senior,LinkedIn
+USR_0973,First-Year,WhatsApp
+USR_0974,First-Year,WhatsApp
+USR_0975,First-Year,WhatsApp
+USR_0976,Senior,Campus Poster
+USR_0977,First-Year,Campus Poster
+USR_0978,Senior,WhatsApp
+USR_0979,First-Year,Instagram
+USR_0980,First-Year,WhatsApp
+USR_0981,Senior,WhatsApp
+USR_0982,Senior,Instagram
+USR_0983,First-Year,Campus Poster
+USR_0984,Senior,Campus Poster
+USR_0985,Working Pro,LinkedIn
+USR_0986,Senior,WhatsApp
+USR_0987,First-Year,Instagram
+USR_0988,First-Year,WhatsApp
+USR_0989,Working Pro,LinkedIn
+USR_0990,First-Year,WhatsApp
+USR_0991,Working Pro,LinkedIn
+USR_0992,Senior,WhatsApp
+USR_0993,Working Pro,WhatsApp
+USR_0994,Senior,Campus Poster
+USR_0995,Working Pro,WhatsApp
+USR_0996,First-Year,LinkedIn
+USR_0997,Senior,WhatsApp
+USR_0998,First-Year,WhatsApp
+USR_0999,Senior,WhatsApp
+USR_1000,Senior,WhatsApp
+USR_1001,Working Pro,Instagram
+USR_1002,Working Pro,WhatsApp
+USR_1003,Senior,Campus Poster
+USR_1004,First-Year,LinkedIn
+USR_1005,First-Year,LinkedIn
+USR_1006,Senior,LinkedIn
+USR_1007,First-Year,LinkedIn
+USR_1008,First-Year,Instagram
+USR_1009,First-Year,WhatsApp
+USR_1010,First-Year,WhatsApp
+USR_1011,First-Year,Instagram
+USR_1012,First-Year,Campus Poster
+USR_1013,First-Year,Instagram
+USR_1014,First-Year,LinkedIn
+USR_1015,Working Pro,Instagram
+USR_1016,First-Year,LinkedIn
+USR_1017,First-Year,LinkedIn
+USR_1018,Senior,WhatsApp
+USR_1019,First-Year,LinkedIn
+USR_1020,Working Pro,WhatsApp
+USR_1021,Senior,WhatsApp
+USR_1022,First-Year,Instagram
+USR_1023,First-Year,WhatsApp
+USR_1024,Working Pro,WhatsApp
+USR_1025,Working Pro,WhatsApp
+USR_1026,Senior,Campus Poster
+USR_1027,Senior,LinkedIn
+USR_1028,First-Year,LinkedIn
+USR_1029,Working Pro,Instagram
+USR_1030,First-Year,Instagram
+USR_1031,Working Pro,WhatsApp
+USR_1032,Senior,LinkedIn
+USR_1033,Senior,Instagram
+USR_1034,Senior,LinkedIn
+USR_1035,First-Year,WhatsApp
+USR_1036,First-Year,Instagram
+USR_1037,First-Year,LinkedIn
+USR_1038,First-Year,WhatsApp
+USR_1039,Senior,LinkedIn
+USR_1040,First-Year,WhatsApp
+USR_1041,First-Year,WhatsApp
+USR_1042,Working Pro,Instagram
+USR_1043,Working Pro,WhatsApp
+USR_1044,Working Pro,LinkedIn
+USR_1045,Working Pro,LinkedIn
+USR_1046,First-Year,WhatsApp
+USR_1047,First-Year,Campus Poster
+USR_1048,Senior,WhatsApp
+USR_1049,Senior,WhatsApp
+USR_1050,First-Year,WhatsApp
+USR_1051,Working Pro,WhatsApp
+USR_1052,First-Year,WhatsApp
+USR_1053,First-Year,Instagram
+USR_1054,Senior,Campus Poster
+USR_1055,Senior,WhatsApp
+USR_1056,Senior,LinkedIn
+USR_1057,First-Year,Instagram
+USR_1058,Working Pro,Instagram
+USR_1059,First-Year,LinkedIn
+USR_1060,First-Year,WhatsApp
+USR_1061,Working Pro,WhatsApp
+USR_1062,Working Pro,Instagram
+USR_1063,Working Pro,Instagram
+USR_1064,Working Pro,WhatsApp
+USR_1065,Senior,WhatsApp
+USR_1066,Senior,Campus Poster
+USR_1067,First-Year,Instagram
+USR_1068,First-Year,Campus Poster
+USR_1069,First-Year,Instagram
+USR_1070,First-Year,WhatsApp
+USR_1071,Senior,LinkedIn
+USR_1072,Senior,LinkedIn
+USR_1073,First-Year,WhatsApp
+USR_1074,First-Year,LinkedIn
+USR_1075,Senior,Instagram
+USR_1076,First-Year,WhatsApp
+USR_1077,Working Pro,Instagram
+USR_1078,Senior,LinkedIn
+USR_1079,Senior,Campus Poster
+USR_1080,Senior,WhatsApp
+USR_1081,Working Pro,WhatsApp
+USR_1082,First-Year,LinkedIn
+USR_1083,Senior,WhatsApp
+USR_1084,Senior,Instagram
+USR_1085,First-Year,Instagram
+USR_1086,Working Pro,WhatsApp
+USR_1087,Senior,LinkedIn
+USR_1088,Senior,LinkedIn
+USR_1089,Working Pro,WhatsApp
+USR_1090,Working Pro,Campus Poster
+USR_1091,Senior,Instagram
+USR_1092,Working Pro,LinkedIn
+USR_1093,Senior,Instagram
+USR_1094,Senior,LinkedIn
+USR_1095,Senior,Campus Poster
+USR_1096,Senior,LinkedIn
+USR_1097,First-Year,Instagram
+USR_1098,Working Pro,Instagram
+USR_1099,Working Pro,WhatsApp
+USR_1100,First-Year,Instagram
+USR_1101,Working Pro,WhatsApp
+USR_1102,First-Year,WhatsApp
+USR_1103,First-Year,WhatsApp
+USR_1104,Senior,Campus Poster
+USR_1105,First-Year,Instagram
+USR_1106,Working Pro,Instagram
+USR_1107,Working Pro,Instagram
+USR_1108,Senior,LinkedIn
+USR_1109,First-Year,Campus Poster
+USR_1110,First-Year,LinkedIn
+USR_1111,Senior,WhatsApp
+USR_1112,Working Pro,WhatsApp
+USR_1113,Senior,Instagram
+USR_1114,First-Year,Instagram
+USR_1115,Senior,WhatsApp
+USR_1116,Senior,WhatsApp
+USR_1117,Senior,Instagram
+USR_1118,First-Year,WhatsApp
+USR_1119,Senior,Instagram
+USR_1120,Senior,Campus Poster
+USR_1121,Working Pro,LinkedIn
+USR_1122,First-Year,WhatsApp
+USR_1123,Senior,Instagram
+USR_1124,Working Pro,Instagram
+USR_1125,First-Year,LinkedIn
+USR_1126,Working Pro,Campus Poster
+USR_1127,Senior,WhatsApp
+USR_1128,First-Year,LinkedIn
+USR_1129,First-Year,Instagram
+USR_1130,Senior,Instagram
+USR_1131,First-Year,WhatsApp
+USR_1132,Senior,Instagram
+USR_1133,First-Year,LinkedIn
+USR_1134,Senior,WhatsApp
+USR_1135,First-Year,WhatsApp
+USR_1136,Working Pro,Instagram
+USR_1137,Working Pro,WhatsApp
+USR_1138,Working Pro,WhatsApp
+USR_1139,Senior,WhatsApp
+USR_1140,First-Year,Instagram
+USR_1141,Senior,LinkedIn
+USR_1142,First-Year,Instagram
+USR_1143,First-Year,WhatsApp
+USR_1144,First-Year,LinkedIn
+USR_1145,Senior,LinkedIn
+USR_1146,Senior,Instagram
+USR_1147,Senior,Campus Poster
+USR_1148,First-Year,WhatsApp
+USR_1149,First-Year,LinkedIn
+USR_1150,Working Pro,WhatsApp
+USR_1151,First-Year,LinkedIn
+USR_1152,Senior,WhatsApp
+USR_1153,First-Year,WhatsApp
+USR_1154,Senior,WhatsApp
+USR_1155,Senior,LinkedIn
+USR_1156,First-Year,WhatsApp
+USR_1157,First-Year,Instagram
+USR_1158,Senior,LinkedIn
+USR_1159,Senior,WhatsApp
+USR_1160,First-Year,Instagram
+USR_1161,Working Pro,WhatsApp
+USR_1162,First-Year,LinkedIn
+USR_1163,First-Year,LinkedIn
+USR_1164,Working Pro,WhatsApp
+USR_1165,First-Year,WhatsApp
+USR_1166,Senior,WhatsApp
+USR_1167,First-Year,Campus Poster
+USR_1168,First-Year,LinkedIn
+USR_1169,Working Pro,LinkedIn
+USR_1170,First-Year,LinkedIn
+USR_1171,Working Pro,WhatsApp
+USR_1172,First-Year,LinkedIn
+USR_1173,First-Year,Instagram
+USR_1174,First-Year,WhatsApp
+USR_1175,Senior,WhatsApp
+USR_1176,First-Year,WhatsApp
+USR_1177,Working Pro,LinkedIn
+USR_1178,Senior,Campus Poster
+USR_1179,Working Pro,WhatsApp
+USR_1180,First-Year,LinkedIn
+USR_1181,Working Pro,WhatsApp
+USR_1182,Senior,Campus Poster
+USR_1183,Senior,WhatsApp
+USR_1184,Working Pro,LinkedIn
+USR_1185,Senior,Instagram
+USR_1186,Senior,Instagram
+USR_1187,First-Year,LinkedIn
+USR_1188,First-Year,WhatsApp
+USR_1189,Working Pro,WhatsApp
+USR_1190,Senior,WhatsApp
+USR_1191,Senior,WhatsApp
+USR_1192,Senior,LinkedIn
+USR_1193,First-Year,WhatsApp
+USR_1194,First-Year,WhatsApp
+USR_1195,Senior,LinkedIn
+USR_1196,First-Year,Campus Poster
+USR_1197,First-Year,LinkedIn
+USR_1198,Senior,WhatsApp
+USR_1199,First-Year,WhatsApp
+USR_1200,Senior,Campus Poster
+USR_1201,First-Year,WhatsApp
+USR_1202,Senior,WhatsApp
+USR_1203,First-Year,LinkedIn
+USR_1204,Senior,LinkedIn
+USR_1205,First-Year,LinkedIn
+USR_1206,First-Year,WhatsApp
+USR_1207,First-Year,WhatsApp
+USR_1208,Senior,Campus Poster
+USR_1209,Senior,WhatsApp
+USR_1210,First-Year,LinkedIn
+USR_1211,Senior,Instagram
+USR_1212,Working Pro,LinkedIn
+USR_1213,Senior,WhatsApp
+USR_1214,First-Year,WhatsApp
+USR_1215,Senior,LinkedIn
+USR_1216,First-Year,Instagram
+USR_1217,First-Year,Campus Poster
+USR_1218,Working Pro,WhatsApp
+USR_1219,First-Year,WhatsApp
+USR_1220,Senior,Campus Poster
+USR_1221,Senior,Instagram
+USR_1222,Senior,Instagram
+USR_1223,Senior,WhatsApp
+USR_1224,First-Year,LinkedIn
+USR_1225,First-Year,Instagram
+USR_1226,Senior,LinkedIn
+USR_1227,First-Year,LinkedIn
+USR_1228,First-Year,WhatsApp
+USR_1229,First-Year,LinkedIn
+USR_1230,First-Year,WhatsApp
+USR_1231,First-Year,LinkedIn
+USR_1232,First-Year,Campus Poster
+USR_1233,Senior,WhatsApp
+USR_1234,Senior,Instagram
+USR_1235,Working Pro,WhatsApp
+USR_1236,First-Year,LinkedIn
+USR_1237,First-Year,Campus Poster
+USR_1238,First-Year,WhatsApp
+USR_1239,Senior,WhatsApp
+USR_1240,Senior,LinkedIn
+USR_1241,First-Year,WhatsApp
+USR_1242,Working Pro,Instagram
+USR_1243,First-Year,Campus Poster
+USR_1244,Senior,LinkedIn
+USR_1245,Senior,WhatsApp
+USR_1246,Working Pro,LinkedIn
+USR_1247,Senior,Instagram
+USR_1248,Working Pro,WhatsApp
+USR_1249,First-Year,LinkedIn
+USR_1250,Working Pro,LinkedIn
+USR_1251,First-Year,LinkedIn
+USR_1252,Working Pro,WhatsApp
+USR_1253,Senior,Instagram
+USR_1254,Working Pro,WhatsApp
+USR_1255,Senior,WhatsApp
+USR_1256,Senior,Instagram
+USR_1257,Senior,Instagram
+USR_1258,Senior,WhatsApp
+USR_1259,First-Year,WhatsApp
+USR_1260,First-Year,WhatsApp
+USR_1261,First-Year,WhatsApp
+USR_1262,First-Year,WhatsApp
+USR_1263,Working Pro,WhatsApp
+USR_1264,First-Year,LinkedIn
+USR_1265,Working Pro,Instagram
+USR_1266,First-Year,LinkedIn
+USR_1267,First-Year,LinkedIn
+USR_1268,Senior,WhatsApp
+USR_1269,Senior,Campus Poster
+USR_1270,Senior,Instagram
+USR_1271,Senior,Instagram
+USR_1272,Senior,Instagram
+USR_1273,First-Year,Campus Poster
+USR_1274,Working Pro,LinkedIn
+USR_1275,Working Pro,WhatsApp
+USR_1276,Senior,LinkedIn
+USR_1277,First-Year,Instagram
+USR_1278,Senior,Instagram
+USR_1279,First-Year,LinkedIn
+USR_1280,First-Year,WhatsApp
+USR_1281,First-Year,WhatsApp
+USR_1282,Senior,Campus Poster
+USR_1283,Working Pro,LinkedIn
+USR_1284,Senior,LinkedIn
+USR_1285,Senior,WhatsApp
+USR_1286,First-Year,WhatsApp
+USR_1287,First-Year,Instagram
+USR_1288,First-Year,LinkedIn
+USR_1289,Working Pro,Instagram
+USR_1290,First-Year,LinkedIn
+USR_1291,Working Pro,LinkedIn
+USR_1292,Senior,WhatsApp
+USR_1293,First-Year,Instagram
+USR_1294,Senior,LinkedIn
+USR_1295,Senior,LinkedIn
+USR_1296,Working Pro,LinkedIn
+USR_1297,Working Pro,Campus Poster
+USR_1298,First-Year,WhatsApp
+USR_1299,First-Year,Instagram
+USR_1300,Senior,WhatsApp
+USR_1301,Working Pro,LinkedIn
+USR_1302,First-Year,WhatsApp
+USR_1303,Senior,WhatsApp
+USR_1304,Senior,LinkedIn
+USR_1305,Senior,WhatsApp
+USR_1306,First-Year,LinkedIn
+USR_1307,Senior,Campus Poster
+USR_1308,Working Pro,WhatsApp
+USR_1309,First-Year,Instagram
+USR_1310,First-Year,LinkedIn
+USR_1311,Working Pro,LinkedIn
+USR_1312,First-Year,WhatsApp
+USR_1313,Working Pro,WhatsApp
+USR_1314,Senior,WhatsApp
+USR_1315,First-Year,WhatsApp
+USR_1316,Working Pro,WhatsApp
+USR_1317,First-Year,LinkedIn
+USR_1318,Senior,Instagram
+USR_1319,First-Year,Instagram
+USR_1320,Senior,LinkedIn
+USR_1321,First-Year,WhatsApp
+USR_1322,First-Year,WhatsApp
+USR_1323,Working Pro,WhatsApp
+USR_1324,First-Year,WhatsApp
+USR_1325,Senior,LinkedIn
+USR_1326,First-Year,LinkedIn
+USR_1327,Senior,WhatsApp
+USR_1328,First-Year,WhatsApp
+USR_1329,Working Pro,Instagram
+USR_1330,Senior,Instagram
+USR_1331,First-Year,WhatsApp
+USR_1332,First-Year,Campus Poster
+USR_1333,First-Year,Campus Poster
+USR_1334,Senior,WhatsApp
+USR_1335,First-Year,WhatsApp
+USR_1336,Working Pro,LinkedIn
+USR_1337,First-Year,Campus Poster
+USR_1338,First-Year,Instagram
+USR_1339,Senior,WhatsApp
+USR_1340,Senior,WhatsApp
+USR_1341,First-Year,LinkedIn
+USR_1342,First-Year,LinkedIn
+USR_1343,First-Year,WhatsApp
+USR_1344,Senior,Instagram
+USR_1345,Senior,LinkedIn
+USR_1346,Senior,Instagram
+USR_1347,Working Pro,Instagram
+USR_1348,Working Pro,Instagram
+USR_1349,Senior,LinkedIn
+USR_1350,Working Pro,LinkedIn
+USR_1351,First-Year,WhatsApp
+USR_1352,First-Year,LinkedIn
+USR_1353,First-Year,WhatsApp
+USR_1354,First-Year,LinkedIn
+USR_1355,Senior,WhatsApp
+USR_1356,Working Pro,WhatsApp
+USR_1357,First-Year,WhatsApp
+USR_1358,First-Year,WhatsApp
+USR_1359,Senior,Instagram
+USR_1360,Working Pro,Instagram
+USR_1361,First-Year,LinkedIn
+USR_1362,Senior,WhatsApp
+USR_1363,First-Year,WhatsApp
+USR_1364,First-Year,WhatsApp
+USR_1365,Working Pro,WhatsApp
+USR_1366,Working Pro,Instagram
+USR_1367,First-Year,WhatsApp
+USR_1368,Working Pro,WhatsApp
+USR_1369,Senior,WhatsApp
+USR_1370,Working Pro,WhatsApp
+USR_1371,Senior,LinkedIn
+USR_1372,Senior,LinkedIn
+USR_1373,Senior,WhatsApp
+USR_1374,Senior,WhatsApp
+USR_1375,First-Year,WhatsApp
+USR_1376,First-Year,WhatsApp
+USR_1377,First-Year,WhatsApp
+USR_1378,Senior,Campus Poster
+USR_1379,First-Year,LinkedIn
+USR_1380,Senior,LinkedIn
+USR_1381,Working Pro,LinkedIn
+USR_1382,First-Year,LinkedIn
+USR_1383,Senior,LinkedIn
+USR_1384,First-Year,LinkedIn
+USR_1385,Working Pro,Instagram
+USR_1386,First-Year,WhatsApp
+USR_1387,Senior,LinkedIn
+USR_1388,Working Pro,LinkedIn
+USR_1389,Working Pro,Instagram
+USR_1390,Senior,LinkedIn
+USR_1391,Senior,LinkedIn
+USR_1392,Senior,WhatsApp
+USR_1393,Working Pro,LinkedIn
+USR_1394,Senior,WhatsApp
+USR_1395,First-Year,WhatsApp
+USR_1396,Working Pro,WhatsApp
+USR_1397,Senior,LinkedIn
+USR_1398,Senior,WhatsApp
+USR_1399,First-Year,WhatsApp
+USR_1400,Senior,Instagram
+USR_1401,First-Year,WhatsApp
+USR_1402,Senior,LinkedIn
+USR_1403,First-Year,LinkedIn
+USR_1404,Senior,WhatsApp
+USR_1405,Working Pro,Instagram
+USR_1406,First-Year,WhatsApp
+USR_1407,Working Pro,LinkedIn
+USR_1408,First-Year,LinkedIn
+USR_1409,Working Pro,LinkedIn
+USR_1410,Senior,LinkedIn
+USR_1411,Senior,WhatsApp
+USR_1412,Senior,WhatsApp
+USR_1413,Working Pro,Instagram
+USR_1414,First-Year,LinkedIn
+USR_1415,First-Year,Instagram
+USR_1416,Senior,Instagram
+USR_1417,Working Pro,Instagram
+USR_1418,Senior,LinkedIn
+USR_1419,Senior,WhatsApp
+USR_1420,First-Year,Instagram
+USR_1421,Working Pro,LinkedIn
+USR_1422,First-Year,WhatsApp
+USR_1423,Senior,Instagram
+USR_1424,First-Year,Instagram
+USR_1425,First-Year,LinkedIn
+USR_1426,First-Year,WhatsApp
+USR_1427,First-Year,WhatsApp
+USR_1428,Senior,Instagram
+USR_1429,First-Year,Campus Poster
+USR_1430,First-Year,WhatsApp
+USR_1431,First-Year,WhatsApp
+USR_1432,First-Year,Instagram
+USR_1433,First-Year,WhatsApp
+USR_1434,First-Year,LinkedIn
+USR_1435,Senior,Campus Poster
+USR_1436,Senior,WhatsApp
+USR_1437,Senior,LinkedIn
+USR_1438,Senior,WhatsApp
+USR_1439,First-Year,WhatsApp
+USR_1440,Working Pro,Instagram
+USR_1441,Senior,LinkedIn
+USR_1442,Senior,Campus Poster
+USR_1443,First-Year,LinkedIn
+USR_1444,First-Year,WhatsApp
+USR_1445,First-Year,WhatsApp
+USR_1446,First-Year,WhatsApp
+USR_1447,Senior,WhatsApp
+USR_1448,Senior,WhatsApp
+USR_1449,Senior,WhatsApp
+USR_1450,Senior,LinkedIn
+USR_1451,Working Pro,Instagram
+USR_1452,Senior,LinkedIn
+USR_1453,Working Pro,Instagram
+USR_1454,First-Year,WhatsApp
+USR_1455,First-Year,WhatsApp
+USR_1456,First-Year,LinkedIn
+USR_1457,Senior,LinkedIn
+USR_1458,Working Pro,WhatsApp
+USR_1459,First-Year,Instagram
+USR_1460,Working Pro,Instagram
+USR_1461,First-Year,LinkedIn
+USR_1462,Working Pro,WhatsApp
+USR_1463,First-Year,Instagram
+USR_1464,First-Year,LinkedIn
+USR_1465,Senior,Instagram
+USR_1466,First-Year,Instagram
+USR_1467,First-Year,Instagram
+USR_1468,First-Year,LinkedIn
+USR_1469,Working Pro,WhatsApp
+USR_1470,Senior,LinkedIn
+USR_1471,First-Year,LinkedIn
+USR_1472,Senior,Instagram
+USR_1473,Senior,WhatsApp
+USR_1474,First-Year,WhatsApp
+USR_1475,First-Year,Instagram
+USR_1476,First-Year,Instagram
+USR_1477,First-Year,Campus Poster
+USR_1478,Senior,Instagram
+USR_1479,First-Year,LinkedIn
+USR_1480,Senior,LinkedIn
+USR_1481,Senior,Instagram
+USR_1482,First-Year,LinkedIn
+USR_1483,Senior,LinkedIn
+USR_1484,First-Year,WhatsApp
+USR_1485,Working Pro,LinkedIn
+USR_1486,Senior,Instagram
+USR_1487,Working Pro,WhatsApp
+USR_1488,Senior,WhatsApp
+USR_1489,First-Year,WhatsApp
+USR_1490,Senior,WhatsApp
+USR_1491,Working Pro,WhatsApp
+USR_1492,Senior,LinkedIn
+USR_1493,Working Pro,Campus Poster
+USR_1494,Working Pro,LinkedIn
+USR_1495,First-Year,WhatsApp
+USR_1496,First-Year,WhatsApp
+USR_1497,Senior,LinkedIn
+USR_1498,First-Year,WhatsApp
+USR_1499,Working Pro,Instagram
+USR_1500,Working Pro,LinkedIn
+USR_1501,First-Year,Instagram
+USR_1502,First-Year,WhatsApp
+USR_1503,Senior,LinkedIn
+USR_1504,First-Year,WhatsApp
+USR_1505,Working Pro,Campus Poster
+USR_1506,First-Year,LinkedIn
+USR_1507,Senior,WhatsApp
+USR_1508,First-Year,WhatsApp
+USR_1509,Senior,WhatsApp
+USR_1510,Senior,LinkedIn
+USR_1511,Senior,WhatsApp
+USR_1512,First-Year,LinkedIn
+USR_1513,Senior,WhatsApp
+USR_1514,Working Pro,LinkedIn
+USR_1515,First-Year,Instagram
+USR_1516,First-Year,Instagram
+USR_1517,First-Year,Instagram
+USR_1518,Senior,WhatsApp
+USR_1519,Senior,WhatsApp
+USR_1520,Senior,LinkedIn
+USR_1521,First-Year,WhatsApp
+USR_1522,First-Year,LinkedIn
+USR_1523,Senior,WhatsApp
+USR_1524,Senior,WhatsApp
+USR_1525,Working Pro,WhatsApp
+USR_1526,First-Year,Instagram
+USR_1527,Senior,WhatsApp
+USR_1528,First-Year,LinkedIn
+USR_1529,First-Year,WhatsApp
+USR_1530,Senior,LinkedIn
+USR_1531,Senior,WhatsApp
+USR_1532,Working Pro,Instagram
+USR_1533,First-Year,Instagram
+USR_1534,First-Year,WhatsApp
+USR_1535,Senior,Campus Poster
+USR_1536,Senior,Campus Poster
+USR_1537,First-Year,Instagram
+USR_1538,First-Year,Instagram
+USR_1539,First-Year,WhatsApp
+USR_1540,Working Pro,LinkedIn
+USR_1541,First-Year,WhatsApp
+USR_1542,First-Year,WhatsApp
+USR_1543,First-Year,Campus Poster
+USR_1544,First-Year,WhatsApp
+USR_1545,First-Year,Instagram
+USR_1546,Senior,Instagram
+USR_1547,First-Year,Instagram
+USR_1548,Working Pro,Campus Poster
+USR_1549,First-Year,WhatsApp
+USR_1550,Senior,WhatsApp
+USR_1551,Working Pro,LinkedIn
+USR_1552,Senior,WhatsApp
+USR_1553,Senior,WhatsApp
+USR_1554,First-Year,WhatsApp
+USR_1555,First-Year,Instagram
+USR_1556,Senior,LinkedIn
+USR_1557,Working Pro,WhatsApp
+USR_1558,Senior,LinkedIn
+USR_1559,Senior,WhatsApp
+USR_1560,Senior,WhatsApp
+USR_1561,Senior,Instagram
+USR_1562,First-Year,LinkedIn
+USR_1563,Senior,Instagram
+USR_1564,Working Pro,WhatsApp
+USR_1565,First-Year,Instagram
+USR_1566,Senior,LinkedIn
+USR_1567,First-Year,LinkedIn
+USR_1568,Senior,LinkedIn
+USR_1569,First-Year,Instagram
+USR_1570,Senior,LinkedIn
+USR_1571,Senior,LinkedIn
+USR_1572,First-Year,Campus Poster
+USR_1573,Senior,Instagram
+USR_1574,Senior,LinkedIn
+USR_1575,Working Pro,Instagram
+USR_1576,First-Year,WhatsApp
+USR_1577,First-Year,WhatsApp
+USR_1578,First-Year,LinkedIn
+USR_1579,Working Pro,Campus Poster
+USR_1580,Working Pro,Campus Poster
+USR_1581,Senior,WhatsApp
+USR_1582,Working Pro,LinkedIn
+USR_1583,Senior,WhatsApp
+USR_1584,Senior,Campus Poster
+USR_1585,First-Year,Campus Poster
+USR_1586,Senior,LinkedIn
+USR_1587,First-Year,Instagram
+USR_1588,Working Pro,Instagram
+USR_1589,Senior,LinkedIn
+USR_1590,Senior,WhatsApp
+USR_1591,First-Year,LinkedIn
+USR_1592,First-Year,LinkedIn
+USR_1593,First-Year,LinkedIn
+USR_1594,First-Year,WhatsApp
+USR_1595,First-Year,Campus Poster
+USR_1596,Working Pro,WhatsApp
+USR_1597,Senior,LinkedIn
+USR_1598,First-Year,LinkedIn
+USR_1599,First-Year,LinkedIn
+USR_1600,First-Year,LinkedIn
+USR_1601,Senior,WhatsApp
+USR_1602,Senior,WhatsApp
+USR_1603,Working Pro,LinkedIn
+USR_1604,Senior,LinkedIn
+USR_1605,Working Pro,WhatsApp
+USR_1606,Working Pro,Instagram
+USR_1607,First-Year,LinkedIn
+USR_1608,Working Pro,LinkedIn
+USR_1609,First-Year,Instagram
+USR_1610,Working Pro,WhatsApp
+USR_1611,First-Year,WhatsApp
+USR_1612,Working Pro,Instagram
+USR_1613,Working Pro,LinkedIn
+USR_1614,Working Pro,LinkedIn
+USR_1615,Senior,Instagram
+USR_1616,First-Year,Instagram
+USR_1617,First-Year,Campus Poster
+USR_1618,First-Year,LinkedIn
+USR_1619,First-Year,LinkedIn
+USR_1620,Senior,LinkedIn
+USR_1621,First-Year,WhatsApp
+USR_1622,Working Pro,LinkedIn
+USR_1623,Senior,WhatsApp
+USR_1624,Working Pro,Campus Poster
+USR_1625,First-Year,LinkedIn
+USR_1626,Working Pro,LinkedIn
+USR_1627,Working Pro,WhatsApp
+USR_1628,Senior,WhatsApp
+USR_1629,Senior,WhatsApp
+USR_1630,Senior,LinkedIn
+USR_1631,First-Year,WhatsApp
+USR_1632,Senior,LinkedIn
+USR_1633,First-Year,Instagram
+USR_1634,First-Year,Instagram
+USR_1635,First-Year,LinkedIn
+USR_1636,First-Year,WhatsApp
+USR_1637,First-Year,Instagram
+USR_1638,First-Year,Instagram
+USR_1639,Working Pro,WhatsApp
+USR_1640,Senior,Instagram
+USR_1641,Working Pro,WhatsApp
+USR_1642,First-Year,Instagram
+USR_1643,First-Year,Campus Poster
+USR_1644,Senior,WhatsApp
+USR_1645,First-Year,Instagram
+USR_1646,First-Year,LinkedIn
+USR_1647,Senior,Campus Poster
+USR_1648,First-Year,LinkedIn
+USR_1649,Senior,Instagram
+USR_1650,Senior,WhatsApp
+USR_1651,First-Year,WhatsApp
+USR_1652,First-Year,WhatsApp
+USR_1653,Senior,Campus Poster
+USR_1654,Senior,Instagram
+USR_1655,First-Year,Instagram
+USR_1656,Working Pro,Campus Poster
+USR_1657,First-Year,WhatsApp
+USR_1658,Senior,WhatsApp
+USR_1659,Working Pro,WhatsApp
+USR_1660,First-Year,WhatsApp
+USR_1661,First-Year,WhatsApp
+USR_1662,First-Year,LinkedIn
+USR_1663,First-Year,WhatsApp
+USR_1664,First-Year,WhatsApp
+USR_1665,Senior,WhatsApp
+USR_1666,First-Year,WhatsApp
+USR_1667,Senior,Campus Poster
+USR_1668,Working Pro,Instagram
+USR_1669,Working Pro,Campus Poster
+USR_1670,Senior,LinkedIn
+USR_1671,First-Year,WhatsApp
+USR_1672,Senior,Instagram
+USR_1673,Senior,WhatsApp
+USR_1674,First-Year,WhatsApp
+USR_1675,First-Year,WhatsApp
+USR_1676,Working Pro,WhatsApp
+USR_1677,First-Year,WhatsApp
+USR_1678,First-Year,WhatsApp
+USR_1679,First-Year,LinkedIn
+USR_1680,First-Year,WhatsApp
+USR_1681,Working Pro,WhatsApp
+USR_1682,Senior,Instagram
+USR_1683,Senior,WhatsApp
+USR_1684,First-Year,WhatsApp
+USR_1685,First-Year,Instagram
+USR_1686,Senior,WhatsApp
+USR_1687,First-Year,WhatsApp
+USR_1688,First-Year,LinkedIn
+USR_1689,Senior,WhatsApp
+USR_1690,First-Year,LinkedIn
+USR_1691,Senior,Instagram
+USR_1692,First-Year,WhatsApp
+USR_1693,First-Year,LinkedIn
+USR_1694,First-Year,LinkedIn
+USR_1695,Working Pro,WhatsApp
+USR_1696,Working Pro,LinkedIn
+USR_1697,Working Pro,WhatsApp
+USR_1698,Senior,LinkedIn
+USR_1699,First-Year,WhatsApp
+USR_1700,Senior,LinkedIn
+USR_1701,Senior,WhatsApp
+USR_1702,Working Pro,Instagram
+USR_1703,First-Year,WhatsApp
+USR_1704,Senior,LinkedIn
+USR_1705,First-Year,LinkedIn
+USR_1706,First-Year,Instagram
+USR_1707,Senior,LinkedIn
+USR_1708,Senior,LinkedIn
+USR_1709,First-Year,Instagram
+USR_1710,First-Year,Instagram
+USR_1711,Senior,WhatsApp
+USR_1712,Senior,LinkedIn
+USR_1713,Working Pro,Instagram
+USR_1714,Working Pro,Campus Poster
+USR_1715,Senior,Instagram
+USR_1716,First-Year,WhatsApp
+USR_1717,Senior,WhatsApp
+USR_1718,First-Year,LinkedIn
+USR_1719,First-Year,Instagram
+USR_1720,Working Pro,LinkedIn
+USR_1721,First-Year,LinkedIn
+USR_1722,Working Pro,Instagram
+USR_1723,Senior,WhatsApp
+USR_1724,Senior,Instagram
+USR_1725,Senior,LinkedIn
+USR_1726,Working Pro,WhatsApp
+USR_1727,Senior,LinkedIn
+USR_1728,Senior,Instagram
+USR_1729,First-Year,WhatsApp
+USR_1730,Senior,WhatsApp
+USR_1731,First-Year,Campus Poster
+USR_1732,Senior,WhatsApp
+USR_1733,Senior,LinkedIn
+USR_1734,Senior,LinkedIn
+USR_1735,First-Year,LinkedIn
+USR_1736,First-Year,LinkedIn
+USR_1737,Senior,WhatsApp
+USR_1738,First-Year,LinkedIn
+USR_1739,First-Year,WhatsApp
+USR_1740,First-Year,LinkedIn
+USR_1741,Working Pro,WhatsApp
+USR_1742,Senior,LinkedIn
+USR_1743,First-Year,WhatsApp
+USR_1744,First-Year,WhatsApp
+USR_1745,First-Year,WhatsApp
+USR_1746,Senior,WhatsApp
+USR_1747,Senior,Instagram
+USR_1748,First-Year,WhatsApp
+USR_1749,First-Year,Campus Poster
+USR_1750,First-Year,Campus Poster
+USR_1751,Senior,LinkedIn
+USR_1752,Senior,WhatsApp
+USR_1753,First-Year,WhatsApp
+USR_1754,First-Year,Instagram
+USR_1755,First-Year,WhatsApp
+USR_1756,Working Pro,WhatsApp
+USR_1757,First-Year,LinkedIn
+USR_1758,Senior,Instagram
+USR_1759,Senior,Instagram
+USR_1760,First-Year,WhatsApp
+USR_1761,First-Year,LinkedIn
+USR_1762,First-Year,WhatsApp
+USR_1763,Senior,WhatsApp
+USR_1764,Senior,Instagram
+USR_1765,Senior,WhatsApp
+USR_1766,Senior,WhatsApp
+USR_1767,First-Year,WhatsApp
+USR_1768,Working Pro,Instagram
+USR_1769,Senior,Instagram
+USR_1770,First-Year,LinkedIn
+USR_1771,Working Pro,Instagram
+USR_1772,Senior,WhatsApp
+USR_1773,Senior,LinkedIn
+USR_1774,Senior,WhatsApp
+USR_1775,Working Pro,WhatsApp
+USR_1776,Senior,LinkedIn
+USR_1777,First-Year,Campus Poster
+USR_1778,First-Year,WhatsApp
+USR_1779,Working Pro,WhatsApp
+USR_1780,First-Year,WhatsApp
+USR_1781,First-Year,WhatsApp
+USR_1782,First-Year,Campus Poster
+USR_1783,First-Year,LinkedIn
+USR_1784,Senior,LinkedIn
+USR_1785,Working Pro,Instagram
+USR_1786,First-Year,WhatsApp
+USR_1787,First-Year,LinkedIn
+USR_1788,First-Year,LinkedIn
+USR_1789,Working Pro,LinkedIn
+USR_1790,Senior,Campus Poster
+USR_1791,First-Year,Instagram
+USR_1792,Working Pro,WhatsApp
+USR_1793,Working Pro,Instagram
+USR_1794,Working Pro,WhatsApp
+USR_1795,Working Pro,WhatsApp
+USR_1796,First-Year,WhatsApp
+USR_1797,Senior,WhatsApp
+USR_1798,Senior,LinkedIn
+USR_1799,Working Pro,LinkedIn
+USR_1800,Senior,Campus Poster
