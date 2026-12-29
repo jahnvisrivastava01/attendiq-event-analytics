@@ -1,6 +1,4 @@
-Your README.md looks great, but notice two small formatting glitches from copy-pasting (Use code with caution. appeared inside your markdown, and there is a missing / after github.com in the clone URL).
-Here is the cleaned, copy-paste-ready README.md with the chart embed included and all formatting fixed:
-markdown
+
 # AttendIQ — Event Drop-Off & Capacity Optimization Engine
 
 An end-to-end data analytics and predictive modeling pipeline built to diagnose attendee no-show drivers across community workshops and recommend safe overbooking thresholds to maximize venue seat utilization.
