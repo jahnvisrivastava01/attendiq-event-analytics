@@ -25,7 +25,7 @@ Free campus and community tech workshops frequently experience **35%–40% RSVP 
 
 ![AttendIQ Executive Summary](assets/event_summary.png)
 
-```text
+
 event-attendance-audit/
 ├── assets/
 │   └── event_summary.png       # Multi-panel dashboard visual
