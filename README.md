@@ -4,6 +4,8 @@ An end-to-end data analytics and predictive modeling pipeline built to diagnose 
 
 ---
 
+> **Note:** all data is simulated by the notebook, so findings are illustrative.
+
 ## Business Problem
 
 Free campus and community tech workshops frequently experience **35%–40% RSVP no-show rates**, leaving venues under-utilized when registrations are capped strictly at room capacity.
@@ -39,7 +41,7 @@ Event organizers need data-backed answers to three questions:
 ### Project Structure
 
 ```text
-event-attendance-audit/
+attendiq-event-analytics/
 │
 ├── assets/
 │   └── event_summary.png
@@ -76,17 +78,17 @@ event-attendance-audit/
 
 ### Key Result
 
-For a 100-seat venue, releasing approximately **158 tickets** is projected to achieve around **95% seat utilization**, while maintaining a safety buffer against overcrowding.
+On **simulated data**, a cap of **150 tickets** for a 100-seat room gives about 95 expected arrivals at the 63.2% average show-up rate. Some events would still exceed 100. Free and paid events should be capped separately (see the notebook output).
 
 ---
 
 ## Key Recommendations for Event Organizers
 
-1. **Implement Dynamic Overbooking Buffers:** Consider releasing approximately 150–160 tickets per 100 seats for free weekday and weekend sessions instead of strictly capping registrations at venue capacity.
+1. **Cap free and paid events separately:** show-up was 55.5% for free and 84.9% for paid events.
+2. **Send a 24-hour reminder:** show-up was 72.4% when it was opened and 54.2% when not. This is an association.
+3. **Promote late as well:** sign-ups in the last 0–2 days showed up most (72.8%).
 
-2. **Automate 24-Hour Reminder Nudges:** Prioritize multi-channel reminders through WhatsApp and Email 24 hours before the event, as reminder opens strongly correlate with physical check-ins.
-
-3. **Double Down on High-Intent Channels & Late-Window Promotions:** Focus promotional efforts on the final 48–72 hours before an event, where conversion-to-attendance rates peak.
+Acquisition channels made almost no difference (about 64% each).
 
 ---
 
@@ -95,14 +97,14 @@ For a 100-seat venue, releasing approximately **158 tickets** is projected to ac
 ### 1. Clone the Repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
-cd event-attendance-audit
+git clone https://github.com/jahnvisrivastava01/attendiq-event-analytics.git
+cd attendiq-event-analytics
 ```
 
 ### 2. Install Dependencies
 
 ```bash
-pip install pandas numpy scikit-learn matplotlib seaborn duckdb jupyter
+pip install pandas numpy scikit-learn matplotlib seaborn duckdb scipy jupyter
 ```
 
 ### 3. Launch Jupyter Notebook
