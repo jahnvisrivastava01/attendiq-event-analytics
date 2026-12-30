@@ -2,6 +2,7 @@
 
 An end-to-end data analytics and predictive modeling pipeline built to diagnose attendee no-show drivers across community workshops and recommend safe overbooking thresholds to maximize venue seat utilization.
 
+**[▶ View the animated demo](https://jahnvisrivastava01.github.io/attendiq-event-analytics/attendiq-demo/)**
 ---
 
 > **Note:** all data is simulated by the notebook, so findings are illustrative.
